@@ -31,27 +31,39 @@ e.	Area of Interest:
 ![Screenshot from 2023-12-07 14-50-51](https://github.com/Barathdhilip/73772121110_wiki/assets/146858895/fbe5ed85-9756-40ce-b43f-8a4fea9d6506)
 
 5.	Add the file to the staging area
-
+![Screenshot from 2023-12-07 14-51-33](https://github.com/Barathdhilip/73772121110_wiki/assets/146858895/33bba0b3-fbd1-4b68-b79c-b1fb47277114)
 6.	Commit the file to the repo
+![Screenshot from 2023-12-07 14-51-42](https://github.com/Barathdhilip/73772121110_wiki/assets/146858895/e713238f-fd57-481b-a223-d4bc2fcb7c84)
 7.	Push the file to the remote repo. 1M
+![Screenshot from 2023-12-08 11-41-27](https://github.com/Barathdhilip/73772121110_wiki/assets/146858895/5ea064e7-6787-4fff-82aa-d216009382b9)
 8.	Add the screenshot for each step in GitHub Wiki with the topics and commands. 1M
 
 Q3: Jenkins 8M
 1.	Download and install Jenkins in the Ubuntu VM 2M
+![Screenshot from 2023-12-26 19-29-01](https://github.com/Barathdhilip/73772121110_wiki/assets/146858895/7c3bb62b-44e1-440f-a041-3c83e27e5a80)
+
+
 2.	Configure Jenkins with the user name of your register number and take the screenshot of the homepage 3M
+![Screenshot from 2023-12-09 14-18-00](https://github.com/Barathdhilip/73772121110_wiki/assets/146858895/101d1daa-2a9c-4b35-b82b-9e5d8af0faae)
+
 3.	Create a freestyle project with the name of REGISTER_NUMBER_CI_JOB to display your register number using echo command 2M
-4.	Add the screenshot for each step in GitHub Wiki with the topics and commands. 1M
+![Screenshot from 2023-12-08 11-41-27](https://github.com/Barathdhilip/73772121110_wiki/assets/146858895/f4f9ecd6-6768-4bb9-aaf3-a249d9caac59)
+
+
 
 Q4:Create react app 8M
 1.	Create a basic react app 2M
+![Screenshot from 2023-12-08 14-41-54](https://github.com/Barathdhilip/73772121110_wiki/assets/146858895/0d04d28f-c8f0-443c-8695-70462b3ed3d4)
+
 2.	Edit the app to display the below mentioned details: 2M
-a.	Name:
-b.	Department:
-c.	Year:
-d.	Register Number:
-e.	Area of Interest:
+![Screenshot from 2023-12-08 15-54-41](https://github.com/Barathdhilip/73772121110_wiki/assets/146858895/bcf77d2d-c6ec-41b6-95bb-0f1691796a2a)
+
 3.	Test the app locally and take the screenshot 1M
+![Screenshot from 2023-12-08 15-54-24](https://github.com/Barathdhilip/73772121110_wiki/assets/146858895/3f4131aa-f197-4318-8a71-28342a514cfe)
+
 4.	Deploy the same app in Github Pages 2M
+![Screenshot from 2023-12-08 16-34-14](https://github.com/Barathdhilip/73772121110_wiki/assets/146858895/797167cf-84e4-46a9-8ad3-0e7c7dd40281)
+
 5.	Add the screenshot for each step in GitHub Wiki with the topics and commands 1M
 
 Q5:Deploy the app in Github Pages via Jenkins 9M
