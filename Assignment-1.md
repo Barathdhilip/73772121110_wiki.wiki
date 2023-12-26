@@ -5,8 +5,13 @@ Q1: Virtualization 8M
 ## 1.	Download the Ubuntu VM from osboxes.org (https://www.osboxes.org) 2M
 a.	Image: Ubuntu 23.10 Mantic Minotaur
 b.	Type: VirtualBox (VDI) 64bit
+![image](https://github.com/Barathdhilip/73772121110_wiki/assets/146858895/04df9ce2-1e6f-4694-855b-5070714aae12)
+
 
 ### 2.Import the Ubuntu VM in the virtual box by creating a new VM 3M
+![image](https://github.com/Barathdhilip/73772121110_wiki/assets/146858895/53115f77-5954-4e70-9fed-51abe35c97a9)
+
+
 
 ### 3.Take the screenshot of the login screen of the Ubuntu OS. (This needs to be documented in the GitHub Wiki) 1M
 ![Screenshot from 2023-12-08 17-05-44](https://github.com/Barathdhilip/73772121110_wiki/assets/146858895/fe117dea-6fd1-4d33-9615-d578f68fafbb)
@@ -75,13 +80,7 @@ Q5:Deploy the app in Github Pages via Jenkins 9M
 
 
 
-Q6: Video Creation Assignment: DevOps in 3 Minutes: 9M
-Create a concise and engaging 3-minute video that provides a comprehensive overview of any one of the topics in the given syllabus of DevOps.
-Upload the video in your google drive and share the same with the below mentioned mail IDs.
-•	suganya@ksrct.ac.in
-•	hodcse@ksrct.ac.in
-. Deliverables: 
-•	Video of 3 Minutes or More
+
 
 
 
