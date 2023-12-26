@@ -68,8 +68,12 @@ Q4:Create react app 8M
 
 Q5:Deploy the app in Github Pages via Jenkins 9M
 1.	Create a new freestyle job in Jenkins with the name of REGISTER_NUMBER_REACT_JOB 3M
+![Screenshot from 2023-12-26 19-42-02](https://github.com/Barathdhilip/73772121110_wiki/assets/146858895/9902c3d1-6243-4aac-b4af-d076e076d5e1)
+
 2.	Automate the deployment of above created code in this job. The job should be successfully executed 3M
-3.	Add the screenshot for each step in GitHub Wiki with the topics and commands 3M
+![Screenshot from 2023-12-26 19-42-30](https://github.com/Barathdhilip/73772121110_wiki/assets/146858895/1edaf71d-b372-4f95-a4cf-2a13d1e3fe4f)
+
+
 
 Q6: Video Creation Assignment: DevOps in 3 Minutes: 9M
 Create a concise and engaging 3-minute video that provides a comprehensive overview of any one of the topics in the given syllabus of DevOps.
