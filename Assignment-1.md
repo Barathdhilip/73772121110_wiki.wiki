@@ -22,7 +22,7 @@ Q2:Git + GitHub 8M
 ![Screenshot from 2023-12-07 03-06-51](https://github.com/Barathdhilip/73772121110_wiki/assets/146858895/76e12df8-fd63-4841-9d79-cceaad7c2230)
 
 2.	Create GitHub account with personal mail ID.
-![Screenshot from 2023-12-07 13-54-28](https://github.com/Barathdhilip/73772121110_wiki/assets/146858895/7a445ad0-7400-472c-a52a-cab137b6c0f4)
+![image](https://github.com/Barathdhilip/73772121110_wiki/assets/146858895/499e3441-be03-46b8-aebd-6e32f932aa0e)
 
 3.	Create a remote repo in Github account with the name as register_number. 1M
 ![Screenshot from 2023-12-07 13-54-28](https://github.com/Barathdhilip/73772121110_wiki/assets/146858895/1a482955-3e54-4746-a53f-2f6a646a9033)
